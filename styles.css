@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #89738d;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero / Inicio */
+.hero {
+    background-color: #d1a5d1;
+    text-align: center;
+    padding: 4em 1em;
+}
+
+/* Productos */
+.productos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    padding: 2em;
+}
+
+.producto {
+    border: 1px solid #ddd;
+    padding: 1em;
+    text-align: center;
+    width: 200px;
+}
+
+.producto img {
+    width: 100%;
+}
+
+/* Secciones */
+section {
+    padding: 2em 1em;
+    text-align: center;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    gap: 1em;
+}
+
+input, textarea, button {
+    padding: 0.8em;
+    font-size: 1em;
+}
+
+button {
+    background-color: #987b9b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8d6991;
+}
+
+/* Footer */
+footer {
+    background-color: #7c6183;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
